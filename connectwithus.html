@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /**{
+        background-color: rgb(101, 7, 145);
+      }*/
+      .connect {
+        margin: 50px 100px 50px 100px;
+        height: 700px;
+
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: white;
+        border: 2px solid black;
+        text-align: center;
+      }
+      button{
+        width:80px;
+        height:40px;
+        font-size:15px;
+        color: white;
+        border: 0cap;
+      }
+      form{
+      background-color: white; 
+      padding: 20px;
+      border-radius: 10px; 
+      width: 300px;
+      margin: auto; 
+      size: 200px;
+      
+      }
+      #fullname-input {
+      color: white;   /* 👈 yaha apna pasand ka color likho */
+      font-weight: bold;
+    }
+
+    .footer {
+        background: #850bd7;
+        color: #fff;
+        padding: 50px 80px;
+        width: 100%;       
+        margin: 0;         
+        border-radius: 0;
+      }
+
+      .footer-container {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 40px;
+        width: 100%;
+        background: #850bd7;
+      }
+
+      .footer-col {
+        flex: 1;
+        min-width: 220px;
+        background: #850bd7;
+      }
+
+      .footer h2.logo {
+        font-size: 28px;
+        margin-bottom: 15px;
+        background: #850bd7;
+        /* color: #ffcc00; */
+      }
+
+      .footer h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+        background: #850bd7;
+        /* color: #ffcc00; */
+      }
+
+      .footer p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 8px;
+        background: #850bd7;
+      }
+
+      .footer ul {
+        list-style: none;
+        background: #850bd7;
+      }
+
+      .footer ul li {
+        margin-bottom: 10px;
+        background: #850bd7;
+      }
+
+      .footer ul li a {
+        text-decoration: none;
+        color: #ddd;
+        font-size: 14px;
+        transition: color 0.3s ease;
+        background: #850bd7;
+      }
+
+      .footer ul li a:hover {
+        /* color: #ffcc00; */
+      }
+      #navbar{
+            width: 1300px ;
+            height: 100px;
+            position: sticky;
+            background-color:rgb(191, 10, 227);
+        }
+        #navbar a{
+            color: black;
+            background-color:transparent;
+            margin: 20px;
+            font-size: larger;
+            text-decoration: none;
+            margin-left: 30px;
+            text-align: center;
+
+        }
+        #navbar h1{
+        text-align: center;
+        padding: 20px;
+        font-family:'Times New Roman', Times, serif;
+        color: black;
+        position: sticky;
+
+        }
+        #anchor{
+        width: 700px;
+        margin: 0 auto; /* Horizontal center */
+        background: rgb(102, 6, 150);
+        text-align: center;
+        height: 30px;
+
+    }
+        #anchor a{
+            color: white;
+            text-align: center;
+            margin-top: 100px;
+            
+        }
+    
+    
+    </style>
+  </head>
+  <body>
+    <div id="navbar">
+        <h1 style="color: white;">Journey Joy</h1>
+        <div id="anchor">
+        <a href="./home.html">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./services.html">Services</a>
+        <a href="./connectwithus.html">Connect With us</a>
+        <a href="./contact.html">Contact</a>
+        </div>
+    <div class="connect">
+    <h1 style="background-color: white">Connect With Us</h1>
+    <h4 style="background-color: white">
+        If you have any queries, feel free to reach out to us. We are here to
+        help you plan your perfect trip!
+    </h4>
+      <br />
+      <br />
+      <br />
+
+      <br />
+    <form action="">
+        <input
+          type="text"
+          name="fullname"
+          placeholder="fullname"
+          size="40"
+        /><br />
+        <br />
+        <input type="text" name="phoneno" placeholder="phone no" size="40" />
+        <br /><br />
+        <input type="email" name="mail" placeholder="Mail ID" size="40" />
+        <br /><br />
+      <select id="destination" name="destination" required>
+          <option value="">Select Destination</option>
+          <option value="goa">Goa</option>
+          <option value="manali">Manali</option>
+          <option value="kerala">Kerala</option>
+          <option value="rajasthan">Rajasthan</option>
+          <option value="kashmir">Kashmir</option>
+          <option value="ujjain">Ujjain</option>
+      </select>
+        <br />
+        <br />
+      <label for="">Upload Document</label><br />
+        <br />
+
+      <input type="file" id="file" name="file" accept=".pdf" required /> <br />
+        (*upload only in pdf format)
+        <br /><br />
+      <button style="background-color: green">Submit</button>
+      <button style="background-color: red">Reset</button>
+      </form>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col">
+        <h2 class="logo">Contact</h2>
+        <p>Email : journeyjoy@gmail.com</p>
+        <p>Address : 102 xyz road, Pune,Maharashtra</p>
+        </div>
+        
+        <div class="footer-col">
+        <h3>Get in touch</h3>
+        <p>facebook</p>
+        <p>Instagram</p>
+        <p>+91 9699503018</p>
+        </div>
+        <div class="footer-col">
+          
+          <p>© 2025 Journey Joy</p>
+        </div>
+      </div>
+  
+
+  </body>
+</html>

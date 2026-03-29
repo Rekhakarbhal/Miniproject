@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        
+        #navbar{
+            width: 1300px ;
+            height: 100px;
+            position: sticky;
+            background-color:rgb(191, 10, 227);
+        }
+        #navbar a{
+            color: black;
+            background-color:transparent;
+            margin: 20px;
+            font-size: larger;
+            text-decoration: none;
+            margin-left: 30px;
+            text-align: center;
+
+        }
+        #navbar h1{
+        text-align: center;
+        padding: 20px;
+        font-family:'Times New Roman', Times, serif;
+        color: black;
+        position: sticky;
+
+        }
+        #anchor{
+        width: 700px;
+        margin: 0 auto; /* Horizontal center */
+        background: rgb(102, 6, 150);
+        text-align: center;
+        height: 30px;
+
+    }
+        #anchor a{
+            color: white;
+            text-align: center;
+            margin-top: 100px;
+            
+        }
+        .image-box {
+        width: 300px;  
+        height: auto; 
+        justify-content: center;
+        
+        align-items: center;
+        margin-left: 300px;
+}
+
+    .image-box img {
+        width: 700px; 
+        height: 400px;
+        justify-content: center;
+}
+
+        .footer {
+        background: #850bd7;
+        color: #fff;
+        padding: 50px 80px;
+        width: 100%;       
+        margin: 0;         
+        border-radius: 0;
+    }
+
+    .footer-container {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 40px;
+        width: 100%;
+    }
+
+    .footer-col {
+        flex: 1;
+        min-width: 220px;
+    }
+
+    .footer h2.logo {
+        font-size: 28px;
+        margin-bottom: 15px;
+        /* color: #ffcc00; */
+    }
+
+    .footer h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+        /* color: #ffcc00; */
+    }
+
+    .footer p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 8px;
+    }
+
+    .footer ul {
+        list-style: none;
+    }
+
+    .footer ul li {
+        margin-bottom: 10px;
+    }
+
+    .footer ul li a {
+        text-decoration: none;
+        color: #ddd;
+        font-size: 14px;
+        transition: color 0.3s ease;
+    }
+
+    .footer ul li a:hover {
+        /* color: #ffcc00; */
+}
+
+    @media (max-width: 768px) {
+        .footer {
+        padding: 40px 20px;
+        }
+        .footer-container {
+        flex-direction: column;
+        }
+        .footer-col {
+        margin-bottom: 20px;
+        }
+
+    </style>
+</head>
+<body>
+    <div id="navbar">
+        <h1 style="color: white;">Journey Joy</h1>
+        <div id="anchor">
+        <a href="./home.html">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./services.html">Services</a>
+        <a href="./connectwithus.html">Connect With us</a>
+        <a href="./contact.html">Contact</a>
+        </div>
+
+        <div class="image-box">
+            
+            
+            <img src="media/tour2.jpg" alt="Image 3">
+        </div>
+
+
+        <!-- <div class="parent">
+        <div id="child">Promote Local Culture & Heritage  Showcasing monuments, traditions, food, and lifestyle</div>
+        <div id="child">Provide Easy Travel Information  Destinations, maps, routes, weather, and best time to visit.</div>
+        <div id="child">Enhance User Experience  Online booking, contact support, and travel tips for tourists.</div>
+        <div id="child">Encourage Sustainable Tourism Promoting eco-friendly travel and protecting nature.</div>
+    </div> -->
+
+
+        <footer class="footer">
+        <div class="footer-container">
+        <div class="footer-col">
+        <h2 class="logo">Contact</h2>
+        <p>Email : journeyjoy@gmail.com</p>
+        <p>Address : 102 xyz road, Pune,Maharashtra</p>
+        </div>
+        
+        <div class="footer-col">
+        <h3>Get in touch</h3>
+        <p>facebook</p>
+        <p>Instagram</p>
+        <p>+91 9699503018</p>
+        </div>
+        <div class="footer-col">
+        <p>© 2025 Journey Joy</p>
+        </div>
+    </div>
+
+</body>
+</html>

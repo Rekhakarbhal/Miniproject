@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      
+      .service {
+        margin: 400px 100px 50px 100px;
+        padding: 50px 20px 10px 10px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr); /* 2 divs per row */
+        gap: 20px;
+        max-width: 900px;
+        margin: auto;
+        background-color: white;
+      }
+      #s1 {
+        border: 2px solid black;
+        margin: 20px 50px 20px 50px;
+        padding: 10px 10px 10px 10px;
+        width: 300px;
+        height: 400px;
+        text-align: center;
+
+        display: flex;
+        flex-direction: column; /* vertical stack */
+        align-items: center; /* horizontal center */
+        justify-content: center; /* vertical center */
+        text-align: center;
+        font-size: larger;
+        background-color: white;
+        border-radius: 20%;
+      }
+      .footer {
+        background: #850bd7;
+        color: #fff;
+        padding: 50px 80px;
+        width: 100%;       
+        margin: 0;         
+        border-radius: 0;
+      }
+
+      .footer-container {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 40px;
+        width: 100%;
+        background: #850bd7;
+      }
+
+      .footer-col {
+        flex: 1;
+        min-width: 220px;
+        background: #850bd7;
+      }
+
+      .footer h2.logo {
+        font-size: 28px;
+        margin-bottom: 15px;
+        background: #850bd7;
+        /* color: #ffcc00; */
+      }
+
+      .footer h3 {
+        font-size: 20px;
+        margin-bottom: 15px;
+        background: #850bd7;
+        /* color: #ffcc00; */
+      }
+
+      .footer p {
+        font-size: 14px;
+        line-height: 1.6;
+        margin-bottom: 8px;
+        background: #850bd7;
+      }
+
+      .footer ul {
+        list-style: none;
+        background: #850bd7;
+      }
+
+      .footer ul li {
+        margin-bottom: 10px;
+        background: #850bd7;
+      }
+
+      .footer ul li a {
+        text-decoration: none;
+        color: #ddd;
+        font-size: 14px;
+        transition: color 0.3s ease;
+        background: #850bd7;
+      }
+
+      .footer ul li a:hover {
+        /* color: #ffcc00; */
+      }
+      #navbar{
+            width: 1300px ;
+            height: 100px;
+            position: sticky;
+            background-color:rgb(191, 10, 227);
+        }
+        #navbar a{
+            color: black;
+            background-color:transparent;
+            margin: 20px;
+            font-size: larger;
+            text-decoration: none;
+            margin-left: 30px;
+            text-align: center;
+
+        }
+        #navbar h1{
+        text-align: center;
+        padding: 20px;
+        font-family:'Times New Roman', Times, serif;
+        color: black;
+        position: sticky;
+
+        }
+        #anchor{
+        width: 700px;
+        margin: 0 auto; /* Horizontal center */
+        background: rgb(102, 6, 150);
+        text-align: center;
+        height: 30px;
+
+    }
+        #anchor a{
+            color: white;
+            text-align: center;
+            margin-top: 100px;
+            
+        }
+  </style>
+  </head>
+  <body>
+    <div id="navbar">
+        <h1 style="color: white;">Journey Joy</h1>
+        <div id="anchor">
+        <a href="./home.html">Home</a>
+        <a href="./about.html">About Us</a>
+        <a href="./services.html">Services</a>
+        <a href="./connectwithus.html">Connect With us</a>
+        <a href="./contact.html">Contact</a>
+        </div>
+    <div class="service">
+      <div id="s1">
+        <img src="media/logo2.png" alt="" />
+        Customized Tour Packages Personalized travel plans for families,
+        couples, groups, or solo travelers — tailored to your budget and
+        preferences.
+      </div>
+
+      <div id="s1">
+        <img src="media/logo1.png" alt="" />
+        Holiday & Honeymoon Packages Special trips to exotic destinations with
+        luxurious stays, romantic getaways, and unforgettable experiences.
+      </div>
+
+      <div id="s1">
+        <img src="media/logo4.png" alt="" />
+        Transportation & Accommodation Seamless arrangements for flights,
+        hotels, resorts, cabs, and local transfers at the best rates.
+      </div>
+
+      <div id="s1">
+        <img src="media/logo5.png" alt="" />
+        Adventure & Activities Exciting options like trekking, water sports,
+        safaris, camping, heritage walks, and cultural experiences.
+      </div>
+
+      <div id="s1">
+        <img src="media/logo9.png" alt="" />
+        Guided City Tours Explore historical monuments, cultural landmarks, and
+        hidden gems with professional local guides.
+      </div>
+
+      <div id="s1">
+        <img src="media/logo6.png" alt="" />
+        Visa & Travel Assistance Hassle-free support with travel documents,
+        insurance, and visa guidance for international trips.
+      </div>
+
+      <!-- <div id="s1">
+        <img src="media/logo8.png" alt="" />
+        Corporate & Group Tours Specially curated packages for schools,
+        colleges, and corporate teams to blend travel with learning and bonding.
+      </div> -->
+    </div>
+
+
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-col">
+        <h2 class="logo">Contact</h2>
+        <p>Email : journeyjoy@gmail.com</p>
+        <p>Address : 102 xyz road, Pune,Maharashtra</p>
+          
+        </div>
+        
+        <div class="footer-col">
+        <h3>Get in touch</h3>
+        <p>facebook</p>
+        <p>Instagram</p>
+        <p>+91 9699503018</p>
+        </div>
+        <div class="footer-col">
+          
+        <p>© 2025 Journey Joy</p>
+        </div>
+      </div>
+  </body>
+</html>
